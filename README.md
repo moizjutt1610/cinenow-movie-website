@@ -53,5 +53,9 @@ This is a front-end educational project. The login and signup pages are interfac
 
 ## Author
 
-Muhammad Moiz  
-First-Semester BS Computer Science Student
+Muhammad Moiz(26F-0508)
+Muhammad Tayyab (26F-0533)
+Muhammad Aqib Ali (26F-0543)
+
+
+
